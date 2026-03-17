@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vj Light - Trang chủ</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <span class="brand-highlight">VJ LIGHT</span>
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Chuyển đổi điều hướng"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Trang chủ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Sản phẩm</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Liên hệ</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="hero-content text-white">
+            <h1 class="display-5 fw-bold mb-3">Cửa hàng đèn và công cụ chất lượng</h1>
+            <p class="lead mb-4">
+              Chuyên cung cấp các dòng đèn hiện đại, dụng cụ điện và thiết bị sửa chữa
+              bền bỉ, giá tốt cho gia đình và công trình.
+            </p>
+            <a href="products.html" class="btn btn-warning btn-lg px-4">Xem sản phẩm</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img
+            src="Image\banner.avif"
+            alt="Đèn và công cụ"
+            class="img-fluid hero-image rounded-4 shadow"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar + Products -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Sidebar -->
+        <aside class="col-lg-3">
+          <div class="category-sidebar p-4 rounded-4 shadow-sm">
+            <h4 class="mb-4">Danh mục</h4>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item"><a href="products.html">Đèn LED</a></li>
+              <li class="list-group-item"><a href="products.html">Đèn trang trí</a></li>
+              <li class="list-group-item"><a href="products.html">Dụng cụ điện</a></li>
+              <li class="list-group-item"><a href="products.html">Dụng cụ sửa chữa</a></li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Product Cards -->
+        <div class="col-lg-9">
+          <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+            <h2 class="section-title mb-0">Sản phẩm nổi bật</h2>
+            <a href="products.html" class="btn btn-outline-dark">Xem tất cả</a>
+          </div>
+
+          <div class="row g-4">
+            <!-- Product 1 -->
+            <div class="col-md-6 col-xl-4">
+              <div class="card product-card h-100 border-0 shadow-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+                  class="card-img-top"
+                  alt="Đèn LED âm trần"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Đèn LED âm trần</h5>
+                  <p class="product-price">250.000đ</p>
+                  <a href="products.html" class="btn btn-warning mt-auto">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-6 col-xl-4">
+              <div class="card product-card h-100 border-0 shadow-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=80"
+                  class="card-img-top"
+                  alt="Đèn bàn hiện đại"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Đèn bàn hiện đại</h5>
+                  <p class="product-price">420.000đ</p>
+                  <a href="products.html" class="btn btn-warning mt-auto">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-6 col-xl-4">
+              <div class="card product-card h-100 border-0 shadow-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=900&q=80"
+                  class="card-img-top"
+                  alt="Máy khoan cầm tay"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Máy khoan cầm tay</h5>
+                  <p class="product-price">1.250.000đ</p>
+                  <a href="products.html" class="btn btn-warning mt-auto">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-md-6 col-xl-4">
+              <div class="card product-card h-100 border-0 shadow-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80"
+                  class="card-img-top"
+                  alt="Đèn treo trang trí"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Đèn treo trang trí</h5>
+                  <p class="product-price">680.000đ</p>
+                  <a href="products.html" class="btn btn-warning mt-auto">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-md-6 col-xl-4">
+              <div class="card product-card h-100 border-0 shadow-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1581147036324-c1c6d9fd7f7d?auto=format&fit=crop&w=900&q=80"
+                  class="card-img-top"
+                  alt="Bộ tua vít đa năng"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Bộ tua vít đa năng</h5>
+                  <p class="product-price">180.000đ</p>
+                  <a href="products.html" class="btn btn-warning mt-auto">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-md-6 col-xl-4">
+              <div class="card product-card h-100 border-0 shadow-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80"
+                  class="card-img-top"
+                  alt="Kìm điện cách nhiệt"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Kìm điện cách nhiệt</h5>
+                  <p class="product-price">210.000đ</p>
+                  <a href="products.html" class="btn btn-warning mt-auto">Xem chi tiết</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="section-title">Về cửa hàng Vj Light</h2>
+        <p class="text-muted mx-auto about-text">
+          Vj Light là địa chỉ tin cậy chuyên cung cấp đèn chiếu sáng, đèn trang trí
+          và các loại công cụ điện, dụng cụ sửa chữa chất lượng cao cho gia đình,
+          kỹ thuật viên và nhà thầu.
+        </p>
+      </div>
+
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="feature-box h-100 p-4 shadow-sm rounded-4 bg-white">
+            <div class="feature-icon mb-3">💡</div>
+            <h4>Sản phẩm chất lượng</h4>
+            <p class="mb-0">
+              Chúng tôi chọn lọc các sản phẩm bền, an toàn và phù hợp nhiều nhu cầu sử dụng.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-box h-100 p-4 shadow-sm rounded-4 bg-white">
+            <div class="feature-icon mb-3">💰</div>
+            <h4>Giá tốt</h4>
+            <p class="mb-0">
+              Cam kết mức giá hợp lý, nhiều ưu đãi hấp dẫn cho khách hàng cá nhân và doanh nghiệp.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-box h-100 p-4 shadow-sm rounded-4 bg-white">
+            <div class="feature-icon mb-3">🛡️</div>
+            <h4>Bảo hành</h4>
+            <p class="mb-0">
+              Hỗ trợ bảo hành minh bạch, nhanh chóng, mang đến sự yên tâm khi mua sắm.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5>Vj Light</h5>
+          <p>
+            Cửa hàng chuyên cung cấp đèn, thiết bị điện và công cụ sửa chữa chất lượng cao.
+          </p>
+        </div>
+
+        <div class="col-md-4">
+          <h5>Liên kết nhanh</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="products.html">Sản phẩm</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <h5>Mạng xã hội</h5>
+          <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+      <p class="text-center mb-0">&copy; 2026 Vj Light. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
